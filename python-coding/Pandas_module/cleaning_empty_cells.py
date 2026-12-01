@@ -51,3 +51,17 @@ import pandas as pd
 df = pd.read_csv('data3.csv')
 
 df.fillna(130, inplace = True)
+
+# Replace Only For Specified Columns
+# The example above replaces all empty cells in the whole Data Frame.
+
+# To only replace empty values for one column, specify the column name for the DataFrame:
+
+# Example
+# Replace NULL values in the "Calories" columns with the number 130:
+
+import pandas as pd
+
+df = pd.read_csv('data3.csv')
+
+df.fillna({"Calories": 130}, inplace=True)
