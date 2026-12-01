@@ -35,3 +35,19 @@ df.dropna(inplace = True)
 print(df.to_string())
 
 # Note: Now, the dropna(inplace = True) will NOT return a new DataFrame, but it will remove all rows containing NULL values from the original DataFrame.
+
+# Replace Empty Values
+# Another way of dealing with empty cells is to insert a new value instead.
+
+# This way you do not have to delete entire rows just because of some empty cells.
+
+# The fillna() method allows us to replace empty cells with a value:
+
+# Example
+# Replace NULL values with the number 130:
+
+import pandas as pd
+
+df = pd.read_csv('data3.csv')
+
+df.fillna(130, inplace = True)
