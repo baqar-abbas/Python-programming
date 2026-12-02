@@ -96,3 +96,16 @@ x = df["Calories"].median()
 df.fillna({"Calories": x}, inplace=True)
 
 # Median = the value in the middle, after you have sorted all values ascending.
+
+# Example
+# Calculate the MODE, and replace any empty values with it:
+
+import pandas as pd
+
+df = pd.read_csv('data3.csv')
+
+x = df["Calories"].mode()[0]
+
+df.fillna({"Calories": x}, inplace=True)
+
+# Mode = the value that appears most frequently.
