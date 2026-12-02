@@ -81,3 +81,6 @@ df = pd.read_csv('data3.csv')
 x = df["Calories"].mean()
 
 df.fillna({"Calories": x}, inplace=True)
+
+# Mean = the average value (the sum of all values divided by number of values).
+
