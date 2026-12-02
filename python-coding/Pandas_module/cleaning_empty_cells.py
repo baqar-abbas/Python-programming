@@ -65,3 +65,19 @@ import pandas as pd
 df = pd.read_csv('data3.csv')
 
 df.fillna({"Calories": 130}, inplace=True)
+
+# Replace Using Mean, Median, or Mode
+# A common way to replace empty cells, is to calculate the mean, median or mode value of the column.
+
+# Pandas uses the mean() median() and mode() methods to calculate the respective values for a specified column:
+
+# Example
+# Calculate the MEAN, and replace any empty values with it:
+
+import pandas as pd
+
+df = pd.read_csv('data3.csv')
+
+x = df["Calories"].mean()
+
+df.fillna({"Calories": x}, inplace=True)
