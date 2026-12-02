@@ -81,3 +81,18 @@ df = pd.read_csv('data3.csv')
 x = df["Calories"].mean()
 
 df.fillna({"Calories": x}, inplace=True)
+
+# Mean = the average value (the sum of all values divided by number of values).
+
+# Example
+# Calculate the MEDIAN, and replace any empty values with it:
+
+import pandas as pd
+
+df = pd.read_csv('data3.csv')
+
+x = df["Calories"].median()
+
+df.fillna({"Calories": x}, inplace=True)
+
+# Median = the value in the middle, after you have sorted all values ascending.
